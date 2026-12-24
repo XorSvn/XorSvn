@@ -54,7 +54,7 @@
 <!--tech stack icons-->
 
 <a href="https://skillicons.dev">
-  <img src="https://skillicons.dev/icons?i=git,css,docker,bash,androidstudio,github,html,java,js,linux,mysql,django,nodejs,py,react,sqlite,vscode&perline=17" />
+  <img src="https://skillicons.dev/icons?i=git,css,docker,bash,powershell,androidstudio,github,html,java,js,linux,mysql,django,nodejs,py,react,sqlite,vscode&perline=17" />
 </a>
 
 ## <b>🛠️ Hacking Tools</b> 
